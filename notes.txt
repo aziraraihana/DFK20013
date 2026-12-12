@@ -1,0 +1,31 @@
+LA1B NOTES – My development environment
+Name / class: Aziraihaana Binti Mohd Jauddin / DIT2H
+
+1. Software and its purpose
+VS Code: A code editor where I write and edit HTML, CSS, and JavaScript files.
+
+Live Server: A local web server that automatically refreshes my browser when I save changes.
+
+Chrome DevTools: Tools in the browser to inspect HTML elements, test CSS styles, and check if files are loading correctly.
+
+Bootstrap CSS: Gives my webpage nice styles, buttons, and tables without writing everything myself.
+
+Bootstrap JS: Makes interactive components like buttons work.
+
+Bootstrap Icons: A library of icons I can use on my webpage.
+
+2. Live Server
+Double-click vs Live Server: Double-clicking opens the file directly. Live Server opens it through a local web server — this is the correct way to test a website.
+
+Live Server address: http://127.0.0.1:5500/index.html
+
+Reloads by itself: When I save my file, Live Server refreshes the browser automatically. I don't need to press Refresh.
+
+3. CDN vs local copy
+CDN (Bootstrap from internet): Easy to use — just one link. Works when I have internet. But if internet is down, styles won't load.
+
+Local CSS (Bootstrap from my folder): Works even without internet. But I need to keep the file in the correct folder.
+
+One good point of a CDN: Very easy — no extra files needed.
+
+One good point of a local copy: Works offline — no internet required.
